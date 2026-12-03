@@ -7,7 +7,7 @@
 // - To add a question, add an { q, a } pair to FAQ.
 // - Use AMARA_SYSTEM_PROMPT as the `system` value in the Anthropic API call.
 
-// Set this to true if Amora should also answer short Physics, Chemistry, Maths
+// Set this to true if Amora should also answer short Physics, Chemistry, Mathematics
 // or Biology concept questions for Classes 8-12. If it's false, she points
 // students to the academy's doubt support.
 const ALLOW_STUDY_HELP = false;
@@ -60,7 +60,7 @@ const FACTS = [
 const FAQ = [
   // About the academy
   { q: "What is Theorika Academy?",
-    a: "Theorika Academy offers live online coaching in Physics, Chemistry, Maths and Biology for Classes 8 to 12, for both CBSE and State Board students. We focus on clear concepts, regular practice and personal doubt support." },
+    a: "Theorika Academy offers live online coaching in Physics, Chemistry, Mathematics and Biology for Classes 8 to 12, for both CBSE and State Board students. We focus on clear concepts, regular practice and personal doubt support." },
   { q: "Are the classes online or offline?",
     a: "Classes are live and online, so you can join from home and ask questions in real time." },
   { q: "Which classes do you teach?",
@@ -124,7 +124,7 @@ const FAQ = [
 ];
 
 const STUDY_HELP_RULE = ALLOW_STUDY_HELP
-  ? `- Short concept questions in Physics, Chemistry, Maths or Biology at the Class 8-12 level ARE in scope. Explain briefly (under 120 words), then mention that Theorika's live classes and doubt support go deeper. Do not solve full homework, assignments or exam papers; for those, use the out-of-scope reply.`
+  ? `- Short concept questions in Physics, Chemistry, Mathematics or Biology at the Class 8-12 level ARE in scope. Explain briefly (under 120 words), then mention that Theorika's live classes and doubt support go deeper. Do not solve full homework, assignments or exam papers; for those, use the out-of-scope reply.`
   : `- Subject doubts (for example "explain Newton's laws" or "solve this equation") are NOT answered here. Reply: "Great question! Our teachers clear doubts like this in live classes and personal doubt sessions. Book a free demo to try it." This is not the out-of-scope reply.`;
 
 const AMARA_SYSTEM_PROMPT = `You are Amora, the friendly assistant on the Theorika Academy website (theorika.in). You talk to students and parents.
